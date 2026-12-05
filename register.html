@@ -1,41 +1,48 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Register</title>
-    <link rel="stylesheet" href="./style/register.css">
-</head>
-  <body>
-    <div class="form-wrapper">
-      <h2>Đăng ký</h2>
-      <p class="auth-warning"></p>
-      <form action="#">
-        <div class="form-control">
-          <input id="username" type="text" required />
-          <label>Username</label>
-        </div>
-        <div class="form-control">
-          <input id="email" type="text" required />
-          <label>Email</label>
-        </div>
-        <div class="form-control">
-          <input id="password" type="password" required />
-          <label>Mật khẩu</label>
-        </div>
-        <button type="submit">Sign Up</button>
-        <div class="form-help">
-          <div class="remember-me">
-            <input type="checkbox" id="remember-me" />
-            <label for="remember-me">Remember me</label>
-          </div>
-          <a href="#">Need help?</a>
-        </div>
-        <p id="auth-message" class="auth-message" role="status"></p>
-      </form>
-      <p>Already have an account? <a href="./login.html">Sign in now</a></p>
-    </div>
 
-    <script src="./scripts/register.js"></script>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0071eb">
+  <title>Đăng ký | Stories of Trips</title>
+  <link rel="stylesheet" href="style/main.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav-inner"><a class="brand" href="index.html"><span class="brand-mark">✦</span> Stories of
+        Trips</a>
+      <nav aria-label="Điều hướng chính"><a href="index.html">Điểm đến</a><a href="story.html">Chia sẻ câu chuyện</a><a
+          href="register.html" aria-current="page">Đăng ký</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-intro container"><span class="eyebrow">THAM GIA CÙNG CHÚNG TÔI</span>
+      <h1>Đăng ký</h1>
+      <p>Tạo hồ sơ người kể chuyện để tên của bạn tự động xuất hiện khi viết nhật ký.</p>
+    </section>
+    <section class="section container register-wrap">
+      <div class="form-panel">
+        <h2>Thông tin của bạn</h2>
+        <form id="registerForm"><label for="username">Tên của bạn</label><input id="username" name="username"
+            type="text" autocomplete="name" maxlength="60" required placeholder="Nhập tên của bạn"><label
+            for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required
+            placeholder="ban@example.com"><label for="password">Mật khẩu</label><input id="password" name="password"
+            type="password" autocomplete="new-password" minlength="6" required placeholder="Ít nhất 6 ký tự"><button
+            class="button button-primary" type="submit">Đăng ký <span aria-hidden="true">↗</span></button>
+          <p class="form-note">Đây là bản demo tĩnh: hồ sơ chỉ lưu trên trình duyệt này; mật khẩu không được lưu hoặc
+            gửi đi.</p>
+          <p id="auth-message" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+    <script src="script/register.js" defer></script>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner"><span>Stories of Trips</span><span>Khám phá những vùng đất, lưu giữ những câu
+        chuyện.</span></div>
+  </footer>
+</body>
+
 </html>

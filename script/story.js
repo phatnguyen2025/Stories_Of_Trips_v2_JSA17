@@ -1,52 +1,64 @@
-let storyForm = document.getElementById("storyForm");
+const form = document.getElementById('storyForm');
+const list = document.getElementById('storiesList');
+const message = document.getElementById('formMessage');
 
-// Lấy danh sách câu chuyện
-let stories = JSON.parse(
-    localStorage.getItem("stories")
-) || [];
+function getStories() {
+  try {
+    const value = JSON.parse(localStorage.getItem('stories') || '[]');
+    return Array.isArray(value) ? value : [];
+  } catch (_) { return []; }
+}
 
-// Khi người dùng gửi câu chuyện
-storyForm.addEventListener("submit", function(event) {
+function showStories() {
+  const stories = getStories();
+  list.replaceChildren();
+  if (!stories.length) {
+    const empty = document.createElement('p');
+    empty.className = 'empty-state';
+    empty.textContent = 'Chưa có câu chuyện nào. Hãy viết câu chuyện đầu tiên của bạn!';
+    list.append(empty);
+    return;
+  }
+  stories.slice().reverse().forEach((story) => {
+    const card = document.createElement('article');
+    card.className = 'saved-card';
+    const author = document.createElement('span');
+    author.className = 'eyebrow';
+    author.textContent = story.username || 'Người kể chuyện';
+    const place = document.createElement('h3');
+    place.textContent = story.place || '';
+    const content = document.createElement('p');
+    content.textContent = story.comments || '';
+    card.append(author, place, content);
+    list.append(card);
+  });
+}
 
-    event.preventDefault();
+try {
+  const profile = JSON.parse(localStorage.getItem('tripProfile') || 'null');
+  if (profile?.username) form.elements.username.value = profile.username;
+} catch (_) { }
 
-    let currentUser = JSON.parse(
-        localStorage.getItem("currentUser")
-    );
-
-    if (!currentUser) {
-        alert("Please register or log in first!");
-        return;
-    }
-
-    let place = document.getElementById("place").value.trim();
-    let comments = document.getElementById("comments").value.trim();
-
-    if (place === "" || comments === "") {
-        alert("Please fill in all fields!");
-        return;
-    }
-
-    // Tạo câu chuyện mới
-    let newStory = {
-        username: currentUser.username,
-        place: place,
-        comments: comments
-    };
-
-    // Thêm câu chuyện vào danh sách
-    stories.push(newStory);
-
-    // Lưu vào Local Storage
-    localStorage.setItem("stories", JSON.stringify(stories));
-
-    alert("Your story has been saved!");
-
-    storyForm.reset();
-
-    document.getElementById("username").value =
-        currentUser.username;
-
-    displayStories();
-
+form.addEventListener('submit', (event) => {
+  event.preventDefault();
+  if (!form.reportValidity()) return;
+  const story = {
+    username: form.elements.username.value.trim(),
+    place: form.elements.place.value.trim(),
+    comments: form.elements.comments.value.trim()
+  };
+  if (!story.username || !story.place || !story.comments) return;
+  try {
+    const stories = getStories();
+    stories.push(story);
+    localStorage.setItem('stories', JSON.stringify(stories));
+    message.textContent = 'Đã lưu câu chuyện của bạn trên trình duyệt này.';
+    form.elements.place.value = '';
+    form.elements.comments.value = '';
+    showStories();
+  } catch (_) {
+    message.textContent = 'Không thể lưu câu chuyện trên trình duyệt này.';
+  }
 });
+
+showStories();

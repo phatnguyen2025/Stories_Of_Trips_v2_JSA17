@@ -1,151 +1,108 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="vi">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-  <title>Document</title>
-  <style>
-    div {
-      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-      font-size: 17px;
-      display: flex;
-      gap: 30px;
-    }
-
-    .head {
-      display: block;
-      width: 100%;
-      height: auto;
-    }
-
-    .text {
-      width: 1;
-      position: absolute;
-      top: 30%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      /* Căn giữa chính xác */
-      white-space: nowrap;
-      color: #ffffff;
-      font-weight: bold;
-      pointer-events: none;
-      /* Tránh cản trở click chuột vào ảnh nếu cần */
-    }
-
-    .texts {
-      position: absolute;
-      top: 40%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      /* Căn giữa chính xác */
-      white-space: nowrap;
-      color: #ffffff;
-      pointer-events: none;
-      /* Tránh cản trở click chuột vào ảnh nếu cần */
-    }
-
-    .a {
-      display: flex;
-      justify-content: space-around;
-    }
-
-    .b {
-      display: flex;
-      justify-content: space-around;
-    }
-
-    .c {
-      display: flex;
-      justify-content: space-around;
-    }
-
-    .d {
-      display: flex;
-      justify-content: space-around;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0071eb">
+  <title>Khám phá điểm đến | Stories of Trips</title>
+  <link rel="stylesheet" href="style/main.css">
 </head>
 
 <body>
-  <nav class="navbar navbar-expand-lg bg-body-tertiary">
-    <div class="container-fluid">
-      <a class="navbar-brand" href="#"></a>Stories Of Trips
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
-        aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-        <div class="navbar-nav">
-          <a class="nav-link active" aria-current="page" href="index.html">Tourist Attractions</a>
-          <!-- <a class="nav-link" href="#"></a> -->
-          <a class="nav-link" href="story.html">Your Stories</a>
+  <header class="site-header">
+    <div class="container nav-inner"><a class="brand" href="index.html"><span class="brand-mark">✦</span> Stories of
+        Trips</a>
+      <nav aria-label="Điều hướng chính"><a href="index.html" aria-current="page">Điểm đến</a><a href="story.html">Chia
+          sẻ câu chuyện</a><a href="register.html">Đăng ký</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy"><span class="eyebrow hero-label">CẨM NANG KHÁM PHÁ</span>
+          <h1>Học những điều mới qua những cuộc hành trình</h1>
+          <p>Đừng chỉ nhìn thế giới qua cuốn sách, hãy nhìn nó bằng chính đôi mắt của mình.</p>
+          <div class="hero-actions"><a class="button button-light" href="#diem-den">Khám phá điểm đến <span
+                aria-hidden="true">↗</span></a><a class="hero-secondary" href="story.html">Chia sẻ câu chuyện</a></div>
         </div>
+        <div class="hero-note"><span>01 / 05</span><strong>Những nơi chốn đáng nhớ</strong><span>Việt Nam · Singapore ·
+            Nhật Bản</span></div>
       </div>
-    </div>
-  </nav>
-  <img class="head" src="a.jpg" alt="hình nền">
-  <h1 class="text">Học những điều mới qua những cuộc hành trình</h1>
-  <p class="texts">Đừng chỉ nhìn thế giới qua cuốn sách, hãy nhìn nó bằng chính đôi mắt của mình.</p>
-  <h2>Nội dung</h2>
-  <div class="card" style="width: 18rem;">
-    <img src="https://tse2.mm.bing.net/th/id/OIP.GG9onGjo8x5j2CzMinbztQHaEJ?r=0&pid=Api&h=220&P=0" class="card-img-top"
-      alt="...">
-    <div class="card-body">
-      <h5 class="card-title">Card title</h5>
-      <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
-        content.</p>
-      <a href="#" class="btn btn-primary">Go</a>
-    </div>
-  </div>
-  <div class="card" style="width: 18rem;">
-    <img src="https://tse3.mm.bing.net/th/id/OIP.ohN2H0rWMN_B9AX_wLEJnwHaER?r=0&pid=Api&h=220&P=0" class="card-img-top"
-      alt="...">
-    <div class="card-body">
-      <h5 class="card-title">Singapore</h5>
-      <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
-        content.</p>
-      <a href="#" class="btn btn-primary">Go</a>
-    </div>
-  </div>
-  <div class="card" style="width: 18rem;">
-    <img src="https://tse4.mm.bing.net/th/id/OIP.SKhTNcykEmU7ehqjdV3FGwHaFj?r=0&pid=Api&h=220&P=0" class="card-img-top"
-      alt="...">
-    <div class="card-body">
-      <h5 class="card-title">Tokyo</h5>
-      <p class="card-text">Cảm nhận vẻ đẹp của Nhật Bản tại Tokyo</p>
-      <a href="#" class="btn btn-primary">Go</a>
-    </div>
-  </div>
-  <div class="card" style="width: 18rem;">
-    <img src="https://tse4.mm.bing.net/th/id/OIP.2y79ZDEKL7fmugYmSi2vLgHaEC?r=0&pid=Api&h=220&P=0" class="card-img-top"
-      alt="...">
-    <div class="card-body">
-      <h5 class="card-title">Hà Nội</h5>
-      <p class="card-text">Ngắm nhìn lịch sử cùng các làng nghề tại Hà Nội</p>
-      <a href="#" class="btn btn-primary">Go</a>
-    </div>
-  </div>
-  <div class="card" style="width: 18rem;">
-    <img src="https://tse1.mm.bing.net/th/id/OIP.IjJWsjcate6djEau8Itc5AHaE7?r=0&pid=Api&h=220&P=0" class="card-img-top"
-      alt="...">
-    <div class="card-body">
-      <h5 class="card-title">Osaka</h5>
-      <p class="card-text">Thưởng thức những bông anh đào tại Osaka</p>
-      <a href="#" class="btn btn-primary">Go</a>
-    </div>
-  </div>
-  <div class="card" style="width: 18rem;">
-    <img src="https://tse3.mm.bing.net/th/id/OIP.NBdKaCmj49KvYj2YpOh3WgHaE8?r=0&pid=Api&h=220&P=0" class="card-img-top"
-      alt="...">
-    <div class="card-body">
-      <h5 class="card-title">Thượng Hải</h5>
-      <p class="card-text">Khám phá thành phố cổ kính Thượng Hải</p>
-      <a href="#" class="btn btn-primary">Go</a>
-    </div>
-  </div>
+    </section>
+    <section id="diem-den" class="section container">
+      <div class="section-heading">
+        <div><span class="eyebrow">ĐIỂM ĐẾN NỔI BẬT</span>
+          <h2>Bắt đầu hành trình của bạn</h2>
+        </div>
+        <p>Khám phá những địa danh và câu chuyện từ năm thành phố trong dự án.</p>
+      </div>
+      <div class="destination-grid">
+        <article class="destination-card">
+          <a class="card-image" href="hochiminh.html"><img
+              src="https://tse2.mm.bing.net/th/id/OIP.GG9onGjo8x5j2CzMinbztQHaEJ?r=0&amp;pid=Api&amp;h=220&amp;P=0"
+              alt="Khung cảnh Thành phố Hồ Chí Minh" loading="lazy"></a>
+          <div class="card-content"><span class="eyebrow">Việt Nam</span>
+            <h3><a href="hochiminh.html">Thành phố Hồ Chí Minh</a></h3>
+            <p>Gặp gỡ những điều mới lạ tại thành phố Hồ Chí Minh</p><a class="text-link" href="hochiminh.html">Khám phá
+              điểm đến <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="destination-card">
+          <a class="card-image" href="singapore.html"><img
+              src="https://tse3.mm.bing.net/th/id/OIP.ohN2H0rWMN_B9AX_wLEJnwHaER?r=0&amp;pid=Api&amp;h=220&amp;P=0"
+              alt="Khung cảnh Singapore" loading="lazy"></a>
+          <div class="card-content"><span class="eyebrow">Singapore</span>
+            <h3><a href="singapore.html">Singapore</a></h3>
+            <p>Tìm hiểu những công trình hiện đại tại Singapore</p><a class="text-link" href="singapore.html">Khám phá
+              điểm đến <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="destination-card">
+          <a class="card-image" href="tokyo..html"><img
+              src="https://tse4.mm.bing.net/th/id/OIP.SKhTNcykEmU7ehqjdV3FGwHaFj?r=0&amp;pid=Api&amp;h=220&amp;P=0"
+              alt="Khung cảnh Tokyo" loading="lazy"></a>
+          <div class="card-content"><span class="eyebrow">Nhật Bản</span>
+            <h3><a href="tokyo..html">Tokyo</a></h3>
+            <p>Cảm nhận vẻ đẹp của Nhật Bản tại Tokyo</p><a class="text-link" href="tokyo..html">Khám phá điểm đến <span
+                aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="destination-card">
+          <a class="card-image" href="hanoi.html"><img
+              src="https://tse4.mm.bing.net/th/id/OIP.2y79ZDEKL7fmugYmSi2vLgHaEC?r=0&amp;pid=Api&amp;h=220&amp;P=0"
+              alt="Khung cảnh Hà Nội" loading="lazy"></a>
+          <div class="card-content"><span class="eyebrow">Việt Nam</span>
+            <h3><a href="hanoi.html">Hà Nội</a></h3>
+            <p>Ngắm nhìn lịch sử và những góc phố của Hà Nội</p><a class="text-link" href="hanoi.html">Khám phá điểm đến
+              <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="destination-card">
+          <a class="card-image" href="osaka.html"><img
+              src="https://tse1.mm.bing.net/th/id/OIP.IjJWsjcate6djEau8Itc5AHaE7?r=0&amp;pid=Api&amp;h=220&amp;P=0"
+              alt="Khung cảnh Osaka" loading="lazy"></a>
+          <div class="card-content"><span class="eyebrow">Nhật Bản</span>
+            <h3><a href="osaka.html">Osaka</a></h3>
+            <p>Thưởng thức mùa hoa anh đào tại Osaka</p><a class="text-link" href="osaka.html">Khám phá điểm đến <span
+                aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="story-callout">
+      <div class="container callout-inner">
+        <div><span class="eyebrow">CÂU CHUYỆN CỦA BẠN</span>
+          <h2>Mỗi chuyến đi đều có điều để kể.</h2>
+          <p>Ghi lại điểm đến và những kỷ niệm của bạn cùng Stories of Trips.</p>
+        </div><a class="button button-light" href="story.html">Viết câu chuyện <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner"><span>Stories of Trips</span><span>Khám phá những vùng đất, lưu giữ những câu
+        chuyện.</span></div>
+  </footer>
 </body>
 
 </html>
