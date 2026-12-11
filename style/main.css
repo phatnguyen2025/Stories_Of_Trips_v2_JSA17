@@ -48,7 +48,7 @@ button {
   margin-inline: auto;
 }
 .site-header {
-  background: #082943;
+  background: #ffffff;
   border-bottom: 1px solid var(--line);
   position: relative;
   z-index: 2;
