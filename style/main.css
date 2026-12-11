@@ -15,7 +15,7 @@ html {
 }
 body {
   margin: 0;
-  background: #f8fbfd;
+  background-color: #F0F7FF;
   color: var(--ink);
   font:
     16px/1.65 "DM Sans",
@@ -25,6 +25,11 @@ body {
 img {
   display: block;
   max-width: 100%;
+}
+.img{
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
 }
 a {
   color: inherit;
@@ -43,7 +48,7 @@ button {
   margin-inline: auto;
 }
 .site-header {
-  background: #fff;
+  background: #082943;
   border-bottom: 1px solid var(--line);
   position: relative;
   z-index: 2;
@@ -228,8 +233,8 @@ h2 {
 }
 .destination-card {
   min-width: 0;
-  background: white;
-  border: 1px solid var(--line);
+  background: #FFFFFF;
+  border: 2px solid var(--line);
   border-radius: 13px;
   overflow: hidden;
   box-shadow: 0 12px 32px #17476a0a;
@@ -318,7 +323,7 @@ h2 {
   font-weight: 700;
 }
 .detail-hero {
-  background: linear-gradient(135deg, #e7f5fd, #f9fcff);
+  background: linear-gradient(135deg, #96d8ff, #3f9fff);
 }
 .detail-hero-inner {
   min-height: 390px;
@@ -333,7 +338,7 @@ h2 {
   height: 280px;
   object-fit: cover;
   border-radius: 14px;
-  box-shadow: 0 18px 35px #0f568625;
+  box-shadow: 0 18px 35px #a1a1a125;
 }
 .back-link {
   display: block;
