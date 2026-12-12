@@ -27,8 +27,8 @@ img {
   max-width: 100%;
 }
 .img{
-    width: 150px;
-    height: 100px;
+    /* width: 150px;
+    height: 100px; */
     object-fit: contain;
 }
 a {
@@ -48,7 +48,7 @@ button {
   margin-inline: auto;
 }
 .site-header {
-  background: #ffffff;
+  background: #061B35;
   border-bottom: 1px solid var(--line);
   position: relative;
   z-index: 2;
