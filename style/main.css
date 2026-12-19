@@ -10,6 +10,9 @@
 * {
   box-sizing: border-box;
 }
+.chatbot{
+  color: #004b96;
+}
 html {
   scroll-behavior: smooth;
 }
@@ -27,8 +30,8 @@ img {
   max-width: 100%;
 }
 .img{
-    /* width: 150px;
-    height: 100px; */
+    width: 150px;
+    height: 100px;
     object-fit: contain;
 }
 a {
@@ -323,7 +326,7 @@ h2 {
   font-weight: 700;
 }
 .detail-hero {
-  background: linear-gradient(135deg, #96d8ff, #3f9fff);
+  background: linear-gradient(135deg, #2e4b73, #004b96);
 }
 .detail-hero-inner {
   min-height: 390px;
@@ -343,7 +346,7 @@ h2 {
 .back-link {
   display: block;
   width: max-content;
-  color: var(--muted);
+  color: whitesmoke;
   font-size: 0.9rem;
   margin-bottom: 38px;
 }
@@ -353,10 +356,11 @@ h2 {
 .detail-hero h1 {
   font-size: clamp(2.8rem, 5vw, 4.5rem);
   margin: 9px 0 17px;
+  color: whitesmoke;
 }
 .detail-hero p {
   font-size: 1.08rem;
-  color: var(--muted);
+  color: whitesmoke;
   max-width: 480px;
 }
 .sights {
